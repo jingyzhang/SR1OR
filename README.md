@@ -1,5 +1,5 @@
 # SR1OR
-This is the official implementation of the paper "Selective Rank-1 Orthogonality Regularization: Rethinking Stability-Plasticity Balance in Continual Medical Image Classification". 
+This is the official implementation of the paper "Selective Rank-1 Orthogonality Regularization: Rethinking Stability-Plasticity Balance in Continual Medical Image Classification". This work has been early accepted by MICCAI26.
 
 ## Introduction
 
